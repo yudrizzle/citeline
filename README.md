@@ -6,7 +6,7 @@
 
 Zero runtime dependencies · Python 3.10+ · local-first · deterministic
 
-[![CI](https://github.com/yu-fde/citeline/actions/workflows/ci.yml/badge.svg)](https://github.com/yu-fde/citeline/actions/workflows/ci.yml)
+[![CI](https://github.com/yudrizzle/citeline/actions/workflows/ci.yml/badge.svg)](https://github.com/yudrizzle/citeline/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-38bdf8.svg)](LICENSE)
 
